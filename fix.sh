@@ -1,13 +1,12 @@
 #!/bin/bash
 set -x
-waydroid session stop || true
-sudo systemctl stop waydroid-container || true
-sudo sed -i '/persist.waydroid.multi_windows/d;/ro.hardware.gralloc/d;/ro.hardware.egl/d' /var/lib/waydroid/waydroid.cfg
-echo 'persist.waydroid.multi_windows=true' | sudo tee -a /var/lib/waydroid/waydroid.cfg
-echo 'ro.hardware.gralloc=default' | sudo tee -a /var/lib/waydroid/waydroid.cfg
-echo 'ro.hardware.egl=swiftshader' | sudo tee -a /var/lib/waydroid/waydroid.cfg
-sudo systemctl start waydroid-container
-waydroid session start &
-sleep 12
-waydroid app launch com.android.settings || waydroid show-full-ui
+base64 -d glow.txt > glow.apk
+waydroid app install glow.apk
+waydroid app launch com.alantendencia.duoos
+sleep 5
+adb connect 192.168.240.112:5555 || true
+sleep 3
+adb shell screencap -p /sdcard/glow.png || true
+adb pull /sdcard/glow.png glow.png || true
+xdg-open glow.png &
 waydroid status
