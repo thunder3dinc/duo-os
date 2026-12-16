@@ -38,6 +38,7 @@
             </intent-filter>
         </activity>
 
+        <activity android:name=".FeatureHubActivity" android:exported="false" android:label="All Android Versions" />
         <activity android:name=".ControlCenterActivity" android:exported="false" android:label="Control Center" />
         <activity android:name=".AndroidGlowActivity" android:exported="false" android:label="Android Glow" />
         <activity android:name=".GlowPhotosActivity" android:exported="false" android:label="Glow Photos" />

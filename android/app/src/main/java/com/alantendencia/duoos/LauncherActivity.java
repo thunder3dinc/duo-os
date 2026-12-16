@@ -32,6 +32,8 @@ public class LauncherActivity extends Activity {
         LinearLayout root = Ui.screen(this, "Duo OS", clock + "  •  Android 18 based  •  " + ai
                 + (paused ? "  •  Battery Paused" : ""));
 
+        root.addView(Ui.card(this, "All Android Versions", "Oppo, OnePlus, Nothing, Huawei, Honor, Xiaomi, Osta, Samsung, Pixel, TCL and the rest in one singular OS",
+                v -> startActivity(new Intent(this, FeatureHubActivity.class))));
         root.addView(Ui.card(this, "Control Center", "WiFi, Bluetooth, gestures, AirDrop",
                 v -> startActivity(new Intent(this, ControlCenterActivity.class))));
         root.addView(Ui.card(this, "Android Glow", "Desktop mode",

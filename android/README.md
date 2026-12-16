@@ -78,3 +78,28 @@ Real Android progress tonight:
    Android 18 system build with an x86 host or cloud builder.
 5. Duo OS will have everything from ColorOS 17 and above, built in our
    own code for Duo OS.
+
+## All Android versions in one singular OS
+
+Alan December 15 2026. Duo OS combines all Android versions from different companies in one singular OS. This includes Oppo, OnePlus, Nothing by OnePlus, Huawei, Honor, Xiaomi, Osta by Huawei, and the rest of the Android versions. Duo OS is Android based on Android 18, completely customizable with no limits, unlimited and infinite, and will have everything from ColorOS 17 and above.
+
+## Feature Hub added December 15 2026
+
+FeatureHubActivity is the Duo OS feature hub. It lists every company
+Android version in one singular OS with signature features as toggles
+saved on the device, all built in Duo OS own code:
+
+Oppo ColorOS 17 and above, OnePlus OxygenOS, Nothing by OnePlus
+Nothing OS, Huawei EMUI and HarmonyOS style, Honor MagicOS, Xiaomi
+HyperOS, Osta by Huawei, Samsung One UI, Google Pixel Android, TCL
+NXTPAPER, vivo OriginOS and Funtouch OS, realme UI, Motorola Hello UI,
+Sony Xperia Android, ASUS ZenUI and ROG UI, Nubia MyOS and RedMagic OS,
+Infinix XOS, Tecno HiOS, itel itel OS, privacy Android versions, and
+Glow PXT Ultra with Duo OS features including Battery Pause, Glow
+Photos, Android Glow, AirDrop, in screen Touch ID like the OnePlus Ace
+6 Ultra, MagSafe 3, MagSafe Qi2 and two USB C ports tools.
+
+The hub has a master toggle per Android version, a turn everything on
+button, a turn everything off button, and a live count of features on.
+It is wired into LauncherActivity as All Android Versions and declared
+in AndroidManifest.xml.
