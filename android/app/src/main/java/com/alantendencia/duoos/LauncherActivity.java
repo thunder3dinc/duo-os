@@ -34,6 +34,8 @@ public class LauncherActivity extends Activity {
 
         root.addView(Ui.card(this, "All Android Versions", "Oppo, OnePlus, Nothing, Huawei, Honor, Xiaomi, Osta, Samsung, Pixel, TCL and the rest in one singular OS",
                 v -> startActivity(new Intent(this, FeatureHubActivity.class))));
+        root.addView(Ui.card(this, "Duo OS Settings", "Display, Battery Pause, Touch ID, Face Unlock, gestures, Android Glow, Glow Photos, Stores, AI Pick, Customize Everything, About Duo OS",
+                v -> startActivity(new Intent(this, SettingsActivity.class))));
         root.addView(Ui.card(this, "Control Center", "WiFi, Bluetooth, gestures, AirDrop",
                 v -> startActivity(new Intent(this, ControlCenterActivity.class))));
         root.addView(Ui.card(this, "Android Glow", "Desktop mode",

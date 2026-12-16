@@ -505,3 +505,31 @@ Brand names identify which Android version each feature family comes
 from. Duo OS remains Android based on Android 18, completely
 customizable with no limits, unlimited and infinite, with everything
 from ColorOS 17 and above.
+
+## Duo OS Settings added December 15 2026
+
+SettingsActivity is the Duo OS Settings home for Glow PXT Ultra, wired
+into LauncherActivity as Duo OS Settings and declared in
+AndroidManifest.xml. Every choice saves on the device.
+
+Sections inside Duo OS Settings:
+
+1. Display. Wide 6.83 inch 16 to 9.5 display, Always On Display,
+   adaptive refresh rate, eye comfort, dark mode, brightness slider,
+   refresh rate choice and resolution choice.
+2. Battery Pause. Real battery level, pause the battery while the phone
+   keeps working and can still charge, like unlimited battery.
+3. In Screen Touch ID like the OnePlus Ace 6 Ultra, with unlock, apps,
+   payments, always ready and animation choices.
+4. Face Unlock, with apps, wake on look and eyes open choices.
+5. Hand Gestures. Xiaomi and Huawei style air gestures in Duo OS own
+   code for scroll, screenshot, calls, music, camera and volume.
+6. Android Glow desktop mode, with auto start, taskbar and layout.
+7. Glow Photos with real unlimited storage, backup, original quality
+   and grid list choices.
+8. Stores. Google Play Store plus alternative stores.
+9. AI Pick. Pick whatever AI you want and save it on the device.
+10. Customize Everything. No limits, unlimited and infinite.
+11. About Duo OS. Android 18 base, all brands combined in one singular
+    OS with everything from ColorOS 17 and above, and FireOS,
+    GrapheneOS, LG, HTC, HP and ZTE out of Duo OS.

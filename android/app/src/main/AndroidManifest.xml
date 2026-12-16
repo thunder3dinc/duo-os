@@ -46,5 +46,6 @@
         <activity android:name=".StoresActivity" android:exported="false" android:label="Stores" />
         <activity android:name=".CustomizeActivity" android:exported="false" android:label="Customize Everything" />
         <activity android:name=".BatteryPauseActivity" android:exported="false" android:label="Battery Pause" />
+        <activity android:name=".SettingsActivity" android:exported="false" android:label="Duo OS Settings" />
     </application>
 </manifest>
