@@ -7,10 +7,10 @@ import android.widget.Switch;
 import android.widget.TextView;
 
 /**
- * Duo OS Feature Hub.
+ * Glow OS Feature Hub.
  *
  * One singular OS combining the signature ideas of every company Android
- * version, rebuilt in Duo OS own code. Every feature is a toggle and the
+ * version, rebuilt in Glow OS own code. Every feature is a toggle and the
  * owner choice saves on the device. Nothing here copies another company
  * code or artwork. Names are used only to tell the owner which company
  * Android version each feature family comes from.
@@ -377,7 +377,7 @@ public class FeatureHubActivity extends Activity {
         {"Ulefone Armor Android", "Ulefone Armor home screen style", "Ulefone Armor camera style", "Ulefone Armor gestures and shortcuts", "Ulefone Armor battery and performance tools", "Ulefone Armor themes and customization", "Ulefone Armor privacy and security tools"},
         {"Blackview BV Android", "Blackview BV home screen style", "Blackview BV camera style", "Blackview BV gestures and shortcuts", "Blackview BV battery and performance tools", "Blackview BV themes and customization", "Blackview BV privacy and security tools"},
         {"Oukitel WP Android", "Oukitel WP home screen style", "Oukitel WP camera style", "Oukitel WP gestures and shortcuts", "Oukitel WP battery and performance tools", "Oukitel WP themes and customization", "Oukitel WP privacy and security tools"},
-        {"Glow PXT Ultra and Duo OS", "Battery Pause unlimited battery", "Glow Photos real unlimited storage", "Android Glow desktop mode", "AirDrop sending and receiving", "In screen Touch ID like OnePlus Ace 6 Ultra", "Face unlock", "MagSafe 3 and MagSafe Qi2 charging", "Two USB C ports tools", "Pick whatever app you want", "Pick whatever AI you want", "Customize everything with no limits"},
+        {"Glow PXT Ultra and Glow OS", "Battery Pause unlimited battery", "Glow Photos real unlimited storage", "Android Glow desktop mode", "AirDrop sending and receiving", "In screen Touch ID like OnePlus Ace 6 Ultra", "Face unlock", "MagSafe 3 and MagSafe Qi2 charging", "Two USB C ports tools", "Pick whatever app you want", "Pick whatever AI you want", "Customize everything with no limits"},
     };
 
     private TextView countView;
@@ -410,7 +410,7 @@ public class FeatureHubActivity extends Activity {
 
         root.addView(Ui.text(this, "All Android Versions", 34, Ui.TEXT, true));
         TextView subtitle = Ui.text(this,
-                "Every single Android version from every single brand combined in one singular Duo OS. "
+                "Every single Android version from every single brand combined in one singular Glow OS. "
                         + "Turn on whatever you want. Choices save on this device.",
                 17, Ui.MUTED, false);
         subtitle.setPadding(0, 8, 0, 20);
@@ -582,6 +582,6 @@ public class FeatureHubActivity extends Activity {
             }
         }
         return on + " of " + total + " features on across "
-                + SECTIONS.length + " Android versions in one singular Duo OS";
+                + SECTIONS.length + " Android versions in one singular Glow OS";
     }
 }

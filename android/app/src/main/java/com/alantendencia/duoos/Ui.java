@@ -11,7 +11,7 @@ import android.widget.LinearLayout;
 import android.widget.ScrollView;
 import android.widget.TextView;
 
-/** Shared Duo OS look and saved owner choices. */
+/** Shared Glow OS look and saved owner choices. */
 public final class Ui {
     public static final int BG = Color.parseColor("#0B0F1A");
     public static final int CARD = Color.parseColor("#182136");

@@ -1,13 +1,17 @@
-# Duo OS Android
+# Glow OS Android
 
-Real Android project for Duo OS. This is the Android app and launcher layer
-for the Android 18 based Duo OS on Glow PXT Ultra. It is not a full AOSP
+Renamed to Glow OS by Alan on December 15 2026. The Android package name
+stays com.alantendencia.duoos so existing installs upgrade in place and
+saved choices stay. Every user visible name is Glow OS.
+
+Real Android project for Glow OS. This is the Android app and launcher layer
+for the Android 18 based Glow OS on Glow PXT Ultra. It is not a full AOSP
 system image. The full system build comes later with an x86 host or cloud
 builder.
 
 ## What is inside
 
-1. LauncherActivity. A real Android home launcher. Android can set Duo OS as
+1. LauncherActivity. A real Android home launcher. Android can set Glow OS as
    the default Home app. It lists every installed app and opens them.
 2. ControlCenterActivity. Toggles for WiFi, Bluetooth, Airplane Mode,
    Flashlight, Do Not Disturb, Android Glow, Hand Gestures and AirDrop, plus
@@ -42,12 +46,12 @@ Install on a phone or emulator:
 adb install app/build/outputs/apk/debug/app-debug.apk
 ```
 
-Then set Duo OS as the default Home app in Android settings to use it as
+Then set Glow OS as the default Home app in Android settings to use it as
 the launcher.
 
 ## Android version note
 
-Duo OS is based on Android 18. The Android 18 SDK is not published for app
+Glow OS is based on Android 18. The Android 18 SDK is not published for app
 builds yet, so this project targets the newest published platform the
 tooling here supports and will move up as Google publishes newer platforms.
 
@@ -64,9 +68,9 @@ Android Studio, ./gradlew assembleDebug builds the same app.
 
 ## Update December 15 2026
 
-Duo OS must be Android. It is based on Android 18 for Glow PXT Ultra.
-Ubuntu Linux in UTM is only the workshop. It is not Duo OS. The web demo
-is not Duo OS either.
+Glow OS must be Android. It is based on Android 18 for Glow PXT Ultra.
+Ubuntu Linux in UTM is only the workshop. It is not Glow OS. The web demo
+is not Glow OS either.
 
 Real Android progress tonight:
 
@@ -76,18 +80,18 @@ Real Android progress tonight:
 3. APK verified with apksigner and aapt2.
 4. Next work is testing on an Android emulator or phone, then the full
    Android 18 system build with an x86 host or cloud builder.
-5. Duo OS will have everything from ColorOS 17 and above, built in our
-   own code for Duo OS.
+5. Glow OS will have everything from ColorOS 17 and above, built in our
+   own code for Glow OS.
 
 ## All Android versions in one singular OS
 
-Alan December 15 2026. Duo OS combines all Android versions from different companies in one singular OS. This includes Oppo, OnePlus, Nothing by OnePlus, Huawei, Honor, Xiaomi, Osta by Huawei, and the rest of the Android versions. Duo OS is Android based on Android 18, completely customizable with no limits, unlimited and infinite, and will have everything from ColorOS 17 and above.
+Alan December 15 2026. Glow OS combines all Android versions from different companies in one singular OS. This includes Oppo, OnePlus, Nothing by OnePlus, Huawei, Honor, Xiaomi, Osta by Huawei, and the rest of the Android versions. Glow OS is Android based on Android 18, completely customizable with no limits, unlimited and infinite, and will have everything from ColorOS 17 and above.
 
 ## Feature Hub added December 15 2026
 
-FeatureHubActivity is the Duo OS feature hub. It lists every company
+FeatureHubActivity is the Glow OS feature hub. It lists every company
 Android version in one singular OS with signature features as toggles
-saved on the device, all built in Duo OS own code:
+saved on the device, all built in Glow OS own code:
 
 Oppo ColorOS 17 and above, OnePlus OxygenOS, Nothing by OnePlus
 Nothing OS, Huawei EMUI and HarmonyOS style, Honor MagicOS, Xiaomi
@@ -95,7 +99,7 @@ HyperOS, Osta by Huawei, Samsung One UI, Google Pixel Android, TCL
 NXTPAPER, vivo OriginOS and Funtouch OS, realme UI, Motorola Hello UI,
 Sony Xperia Android, ASUS ZenUI and ROG UI, Nubia MyOS and RedMagic OS,
 Infinix XOS, Tecno HiOS, itel itel OS, privacy Android versions, and
-Glow PXT Ultra with Duo OS features including Battery Pause, Glow
+Glow PXT Ultra with Glow OS features including Battery Pause, Glow
 Photos, Android Glow, AirDrop, in screen Touch ID like the OnePlus Ace
 6 Ultra, MagSafe 3, MagSafe Qi2 and two USB C ports tools.
 
@@ -106,7 +110,7 @@ in AndroidManifest.xml.
 
 ## Every single Android version from every single brand
 
-Alan clarified December 15 2026 that Duo OS must combine every single
+Alan clarified December 15 2026 that Glow OS must combine every single
 Android version from every single brand, past and present, in one
 singular OS.
 
@@ -135,7 +139,7 @@ LineageOS, CalyxOS, iodéOS, /e/OS, CopperheadOS, AOSP
 variants and custom ROM families, Android Automotive, Android TV,
 Google TV, Wear OS, Android XR, tablets, foldables, gaming phones,
 rugged phones, carrier Android versions, regional brands, special
-editions, and Glow PXT Ultra with Duo OS features.
+editions, and Glow PXT Ultra with Glow OS features.
 
 Every Android version family in the hub:
 
@@ -498,21 +502,21 @@ Every Android version family in the hub:
 357. Ulefone Armor Android
 358. Blackview BV Android
 359. Oukitel WP Android
-360. Glow PXT Ultra and Duo OS
+360. Glow PXT Ultra and Glow OS
 
-All feature families are rebuilt as Duo OS toggles in Duo OS own code.
+All feature families are rebuilt as Glow OS toggles in Glow OS own code.
 Brand names identify which Android version each feature family comes
-from. Duo OS remains Android based on Android 18, completely
+from. Glow OS remains Android based on Android 18, completely
 customizable with no limits, unlimited and infinite, with everything
 from ColorOS 17 and above.
 
-## Duo OS Settings added December 15 2026
+## Glow OS Settings added December 15 2026
 
-SettingsActivity is the Duo OS Settings home for Glow PXT Ultra, wired
-into LauncherActivity as Duo OS Settings and declared in
+SettingsActivity is the Glow OS Settings home for Glow PXT Ultra, wired
+into LauncherActivity as Glow OS Settings and declared in
 AndroidManifest.xml. Every choice saves on the device.
 
-Sections inside Duo OS Settings:
+Sections inside Glow OS Settings:
 
 1. Display. Wide 6.83 inch 16 to 9.5 display, Always On Display,
    adaptive refresh rate, eye comfort, dark mode, brightness slider,
@@ -522,7 +526,7 @@ Sections inside Duo OS Settings:
 3. In Screen Touch ID like the OnePlus Ace 6 Ultra, with unlock, apps,
    payments, always ready and animation choices.
 4. Face Unlock, with apps, wake on look and eyes open choices.
-5. Hand Gestures. Xiaomi and Huawei style air gestures in Duo OS own
+5. Hand Gestures. Xiaomi and Huawei style air gestures in Glow OS own
    code for scroll, screenshot, calls, music, camera and volume.
 6. Android Glow desktop mode, with auto start, taskbar and layout.
 7. Glow Photos with real unlimited storage, backup, original quality
@@ -530,6 +534,6 @@ Sections inside Duo OS Settings:
 8. Stores. Google Play Store plus alternative stores.
 9. AI Pick. Pick whatever AI you want and save it on the device.
 10. Customize Everything. No limits, unlimited and infinite.
-11. About Duo OS. Android 18 base, all brands combined in one singular
+11. About Glow OS. Android 18 base, all brands combined in one singular
     OS with everything from ColorOS 17 and above, and FireOS,
-    GrapheneOS, LG, HTC, HP and ZTE out of Duo OS.
+    GrapheneOS, LG, HTC, HP and ZTE out of Glow OS.

@@ -13,7 +13,7 @@ import java.util.Date;
 import java.util.List;
 import java.util.Locale;
 
-/** Duo OS home launcher for the Android 18 based Duo OS on Glow PXT Ultra. */
+/** Glow OS home launcher for the Android 18 based Glow OS on Glow PXT Ultra. */
 public class LauncherActivity extends Activity {
     @Override protected void onCreate(Bundle saved) {
         super.onCreate(saved);
@@ -29,12 +29,12 @@ public class LauncherActivity extends Activity {
         String clock = new SimpleDateFormat("h:mm a", Locale.US).format(new Date());
         String ai = Ui.prefs(this).getString("ai", "Your AI pick");
         boolean paused = Ui.prefs(this).getBoolean("batteryPaused", false);
-        LinearLayout root = Ui.screen(this, "Duo OS", clock + "  •  Android 18 based  •  " + ai
+        LinearLayout root = Ui.screen(this, "Glow OS", clock + "  •  Android 18 based  •  " + ai
                 + (paused ? "  •  Battery Paused" : ""));
 
         root.addView(Ui.card(this, "All Android Versions", "Oppo, OnePlus, Nothing, Huawei, Honor, Xiaomi, Osta, Samsung, Pixel, TCL and the rest in one singular OS",
                 v -> startActivity(new Intent(this, FeatureHubActivity.class))));
-        root.addView(Ui.card(this, "Duo OS Settings", "Display, Battery Pause, Touch ID, Face Unlock, gestures, Android Glow, Glow Photos, Stores, AI Pick, Customize Everything, About Duo OS",
+        root.addView(Ui.card(this, "Glow OS Settings", "Display, Battery Pause, Touch ID, Face Unlock, gestures, Android Glow, Glow Photos, Stores, AI Pick, Customize Everything, About Glow OS",
                 v -> startActivity(new Intent(this, SettingsActivity.class))));
         root.addView(Ui.card(this, "Control Center", "WiFi, Bluetooth, gestures, AirDrop",
                 v -> startActivity(new Intent(this, ControlCenterActivity.class))));

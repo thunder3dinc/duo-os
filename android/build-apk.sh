@@ -1,5 +1,5 @@
 #!/bin/sh
-# Build the Duo OS debug APK directly with the Android SDK tools.
+# Build the Glow OS debug APK directly with the Android SDK tools.
 # Use this when Gradle cannot run. Normal builds use ./gradlew assembleDebug.
 set -e
 cd "$(dirname "$0")"
@@ -23,7 +23,7 @@ cd "$WORK/dex" && zip -q ../with-dex.apk classes.dex && cd - >/dev/null
 if [ ! -f "$WORK/debug.keystore" ]; then
   keytool -genkeypair -keystore "$WORK/debug.keystore" -storepass android \
     -keypass android -alias androiddebugkey -keyalg RSA -keysize 2048 \
-    -validity 10000 -dname "CN=Android Debug,O=Duo OS,C=US" >/dev/null 2>&1
+    -validity 10000 -dname "CN=Android Debug,O=Glow OS,C=US" >/dev/null 2>&1
 fi
 "$BT/apksigner" sign --ks "$WORK/debug.keystore" --ks-pass pass:android \
   --key-pass pass:android --out "$OUT/app-debug.apk" "$WORK/aligned.apk"

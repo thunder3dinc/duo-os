@@ -13,8 +13,8 @@ import android.widget.TextView;
 import android.widget.Toast;
 
 /**
- * Duo OS Settings. One singular settings home for Glow PXT Ultra.
- * Every owner choice here saves on the device in Duo OS own code.
+ * Glow OS Settings. One singular settings home for Glow PXT Ultra.
+ * Every owner choice here saves on the device in Glow OS own code.
  */
 public class SettingsActivity extends Activity {
 
@@ -29,7 +29,7 @@ public class SettingsActivity extends Activity {
     }
 
     private void build() {
-        LinearLayout root = Ui.screen(this, "Duo OS Settings",
+        LinearLayout root = Ui.screen(this, "Glow OS Settings",
                 "Glow PXT Ultra. Android 18 based. Completely customizable with no limits.");
 
         section(root, "Display");
@@ -55,7 +55,7 @@ public class SettingsActivity extends Activity {
         section(root, "In Screen Touch ID");
         info(root, "In screen Touch ID like the OnePlus Ace 6 Ultra, built into the Glow PXT Ultra display.");
         toggle(root, "set_touch_id", "In Screen Touch ID", true);
-        toggle(root, "set_touch_id_unlock", "Touch ID unlocks Duo OS", true);
+        toggle(root, "set_touch_id_unlock", "Touch ID unlocks Glow OS", true);
         toggle(root, "set_touch_id_apps", "Touch ID for apps", true);
         toggle(root, "set_touch_id_pay", "Touch ID for payments", false);
         toggle(root, "set_touch_id_always_ready", "Touch ID always ready on the lock screen", true);
@@ -65,11 +65,11 @@ public class SettingsActivity extends Activity {
         section(root, "Face Unlock");
         toggle(root, "set_face_unlock", "Face Unlock", true);
         toggle(root, "set_face_unlock_apps", "Face Unlock for apps", true);
-        toggle(root, "set_face_unlock_wake", "Wake Duo OS when you look at it", true);
+        toggle(root, "set_face_unlock_wake", "Wake Glow OS when you look at it", true);
         toggle(root, "set_face_unlock_eyes_open", "Eyes must be open", true);
 
         section(root, "Hand Gestures");
-        info(root, "Every Xiaomi and Huawei hand gesture feature that works without touching the phone, in Duo OS own code.");
+        info(root, "Every Xiaomi and Huawei hand gesture feature that works without touching the phone, in Glow OS own code.");
         toggle(root, "set_gestures", "Hand Gestures", true);
         toggle(root, "set_gesture_scroll", "Air scroll", true);
         toggle(root, "set_gesture_screenshot", "Air screenshot", true);
@@ -80,7 +80,7 @@ public class SettingsActivity extends Activity {
         toggle(root, "set_gesture_volume", "Air volume", false);
 
         section(root, "Android Glow");
-        info(root, "Android Glow is the Duo OS desktop mode, like Samsung DeX, with windows and a taskbar.");
+        info(root, "Android Glow is the Glow OS desktop mode, like Samsung DeX, with windows and a taskbar.");
         toggle(root, "set_android_glow", "Android Glow desktop mode", true);
         toggle(root, "set_glow_auto", "Start Android Glow when a display connects", true);
         toggle(root, "set_glow_taskbar", "Show the Android Glow taskbar", true);
@@ -99,7 +99,7 @@ public class SettingsActivity extends Activity {
                 v -> startActivity(new Intent(this, GlowPhotosActivity.class))));
 
         section(root, "Stores");
-        info(root, "Google Play Store is in Duo OS, plus a way to install alternative stores. Pick whatever app you want.");
+        info(root, "Google Play Store is in Glow OS, plus a way to install alternative stores. Pick whatever app you want.");
         toggle(root, "set_store_play", "Google Play Store", true);
         toggle(root, "set_store_alternative", "Alternative stores", true);
         toggle(root, "set_store_fdroid", "F Droid", false);
@@ -122,11 +122,11 @@ public class SettingsActivity extends Activity {
             Ui.prefs(this).edit().putString("ai", ai.getText().toString().trim()).apply();
             Toast.makeText(this, "Your AI pick is saved", Toast.LENGTH_SHORT).show();
         }));
-        toggle(root, "set_ai_everywhere", "Use your AI pick everywhere in Duo OS", true);
+        toggle(root, "set_ai_everywhere", "Use your AI pick everywhere in Glow OS", true);
         toggle(root, "set_ai_voice", "Voice chat with your AI pick", false);
 
         section(root, "Customize Everything");
-        info(root, "Completely customizable with no limits. Unlimited and infinite. You can do whatever you want in Duo OS.");
+        info(root, "Completely customizable with no limits. Unlimited and infinite. You can do whatever you want in Glow OS.");
         toggle(root, "set_customize_no_limits", "Customize everything with no limits", true);
         toggle(root, "set_customize_icons", "Custom icons", true);
         toggle(root, "set_customize_wallpaper", "Custom wallpaper", true);
@@ -139,15 +139,15 @@ public class SettingsActivity extends Activity {
         root.addView(Ui.card(this, "Control Center", "WiFi, Bluetooth, gestures, AirDrop",
                 v -> startActivity(new Intent(this, ControlCenterActivity.class))));
 
-        section(root, "About Duo OS");
-        info(root, "Duo OS");
-        info(root, "Android 18 base. Duo OS is Android, based on Android 18, for Glow PXT Ultra with the Snapdragon Elite X Ultra 3rd gen.");
-        info(root, "All brands combined in one singular OS. Every single Android version from every single brand, including Oppo, OnePlus, Nothing by OnePlus, Huawei, Honor, Xiaomi, Osta by Huawei, Samsung, Google Pixel, TCL and the rest, with everything from ColorOS 17 and above, built in Duo OS own code.");
-        info(root, "Out of Duo OS: FireOS, GrapheneOS, LG, HTC, HP and ZTE are out. They are not in Duo OS.");
+        section(root, "About Glow OS");
+        info(root, "Glow OS");
+        info(root, "Android 18 base. Glow OS is Android, based on Android 18, for Glow PXT Ultra with the Snapdragon Elite X Ultra 3rd gen.");
+        info(root, "All brands combined in one singular OS. Every single Android version from every single brand, including Oppo, OnePlus, Nothing by OnePlus, Huawei, Honor, Xiaomi, Osta by Huawei, Samsung, Google Pixel, TCL and the rest, with everything from ColorOS 17 and above, built in Glow OS own code.");
+        info(root, "Out of Glow OS: FireOS, GrapheneOS, LG, HTC, HP and ZTE are out. They are not in Glow OS.");
         info(root, "Glow PXT Ultra: MagSafe 3, MagSafe Qi2, two USB C ports, in screen Touch ID like the OnePlus Ace 6 Ultra, face unlock, Battery Pause, Glow Photos with real unlimited storage, Android Glow, AirDrop, hand gestures, Google Play Store and alternative stores.");
         info(root, "This device reports Android " + Build.VERSION.RELEASE
                 + " with SDK " + Build.VERSION.SDK_INT
-                + ". Duo OS moves to the Android 18 platform as Google publishes it for app builds.");
+                + ". Glow OS moves to the Android 18 platform as Google publishes it for app builds.");
         info(root, "Completely customizable with no limits. Unlimited and infinite.");
     }
 

@@ -21,9 +21,9 @@
         android:icon="@drawable/ic_launcher"
         android:label="@string/app_name"
         android:supportsRtl="true"
-        android:theme="@style/Theme.DuoOS">
+        android:theme="@style/Theme.GlowOS">
 
-        <!-- Duo OS home launcher. Android can set this as the default Home app. -->
+        <!-- Glow OS home launcher. Android can set this as the default Home app. -->
         <activity
             android:name=".LauncherActivity"
             android:exported="true"
@@ -46,6 +46,6 @@
         <activity android:name=".StoresActivity" android:exported="false" android:label="Stores" />
         <activity android:name=".CustomizeActivity" android:exported="false" android:label="Customize Everything" />
         <activity android:name=".BatteryPauseActivity" android:exported="false" android:label="Battery Pause" />
-        <activity android:name=".SettingsActivity" android:exported="false" android:label="Duo OS Settings" />
+        <activity android:name=".SettingsActivity" android:exported="false" android:label="Glow OS Settings" />
     </application>
 </manifest>

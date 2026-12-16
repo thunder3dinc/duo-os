@@ -29,6 +29,6 @@ android {
 }
 
 dependencies {
-    // No external dependencies. Duo OS uses only the Android platform APIs,
+    // No external dependencies. Glow OS uses only the Android platform APIs,
     // so the project builds anywhere the Android SDK is installed.
 }

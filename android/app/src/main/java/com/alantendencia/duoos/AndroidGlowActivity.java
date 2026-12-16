@@ -21,7 +21,7 @@ public class AndroidGlowActivity extends Activity {
             root.addView(Ui.card(this, "Window: " + windows[i], "Tap to open",
                     v -> startActivity(new Intent(this, target))));
         }
-        TextView taskbar = Ui.text(this, "Taskbar  •  Duo OS  •  Android Glow  •  Battery Pause", 16, Ui.MUTED, false);
+        TextView taskbar = Ui.text(this, "Taskbar  •  Glow OS  •  Android Glow  •  Battery Pause", 16, Ui.MUTED, false);
         taskbar.setPadding(0, 24, 0, 24);
         root.addView(taskbar);
         root.addView(Ui.accentButton(this, "Open display settings",
